@@ -6,5 +6,4 @@ getFirstElement<number>([1, 2, 3]); // 1
 getFirstElement<string>(["a", "b", "c"]); // "a"
 getFirstElement<boolean>([true, false, true]); // true
 
-getFirstElement([1, "a", true]);
 getFirstElement<number | string | boolean>([1, "a", true]);
