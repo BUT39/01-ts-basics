@@ -8,4 +8,3 @@ getFirstElement<boolean>([true, false, true]); // true
 
 getFirstElement([1, "a", true]);
 getFirstElement<number | string | boolean>([1, "a", true]);
-console.log(getFirstElement([1, "a", true]));
